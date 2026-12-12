@@ -40,4 +40,5 @@ reproducible environments. Data Science & BI Engineering student at Universidad 
 Open to freelance projects and remote contracts. Native **English** and **Spanish** (German B1,
 learning Japanese).
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-dq--datasci.github.io-7FD1FF?logo=githubpages&logoColor=black)](https://dq-datasci.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Quintela-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-andres-quintela-saavedra-634977323)
