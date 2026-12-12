@@ -16,6 +16,7 @@ reproducible environments. Data Science & BI Engineering student at Universidad 
 | Project | What it shows |
 |---|---|
 | **[PrometheusQuant Platform](https://github.com/PrometheusQuant/prometheus-platform)** · [results](https://prometheusquant.github.io/prometheus-platform/resultados/) | Co-founder & lead developer (139 merged PRs). Hexagonal Python platform with a Dagster + DuckDB lakehouse, an anti-overfitting research protocol, paper trading, Prometheus/Grafana monitoring and Oracle Cloud deployment |
+| **[AI support-inbox automation](https://github.com/dq-datasci/inbox-triage-demo)** | Claude triages tickets from Google Sheets and drafts replies; a person approves each one before it lands as a Gmail draft. Structured outputs, refusal fallback, tests in CI |
 | **[OmniVoC](https://github.com/dq-datasci/mobile_banking_indicator)** | Voice-of-Customer analytics on 59,795 Bolivian bank-app reviews: PySpark/Delta lakehouse, NPS by bank, churn logit (ROC-AUC 0.79), Markov models |
 | **[AI-assisted BI with an LLM Wiki](https://github.com/dq-datasci/ProyectoWiki-Influencers)** | Ran an AI agent (Claude Code) to plan a BI project, then independently verified every figure it reported and compared it against Codex: how to use AI agents without trusting them blindly |
 | **[Decision-theory simulator](https://github.com/dq-datasci/U3-T1)** | Python simulation engine + Quarto/R executive reports for an inventory-liquidation decision under risk (EMV, Maximax, Maximin, Laplace, Savage) |
