@@ -15,11 +15,15 @@ reproducible environments. Data Science & BI Engineering student at Universidad 
 
 | Project | What it shows |
 |---|---|
-| **[PrometheusQuant Platform](https://github.com/PrometheusQuant/prometheus-platform)** · [results](https://prometheusquant.github.io/prometheus-platform/resultados/) | Co-founder & lead developer (139 merged PRs). Hexagonal Python platform with a Dagster + DuckDB lakehouse, an anti-overfitting research protocol, paper trading, Prometheus/Grafana monitoring and Oracle Cloud deployment |
+| **[PrometheusQuant Platform](https://github.com/PrometheusQuant/prometheus-platform)** · [results](https://prometheusquant.github.io/prometheus-platform/resultados/) | Creator & lead developer (139 merged PRs). Hexagonal Python platform with a Dagster + DuckDB lakehouse, an anti-overfitting research protocol, paper trading, Prometheus/Grafana monitoring and Oracle Cloud deployment |
+| **[Wiki Stream Pulse](https://github.com/dq-datasci/wiki-stream-pulse)** | Real-time stream processing over every Wikipedia edit (~30 events/s): event-time windows with watermarks, dedup, EWMA spike alerts, Parquet + DuckDB and a live Streamlit dashboard |
 | **[AI support-inbox automation](https://github.com/dq-datasci/inbox-triage-demo)** | Claude triages tickets from Google Sheets and drafts replies; a person approves each one before it lands as a Gmail draft. Structured outputs, refusal fallback, tests in CI |
-| **[OmniVoC](https://github.com/dq-datasci/mobile_banking_indicator)** | Voice-of-Customer analytics on 59,795 Bolivian bank-app reviews: PySpark/Delta lakehouse, NPS by bank, churn logit (ROC-AUC 0.79), Markov models |
+| **[OmniVoC](https://github.com/dq-datasci/mobile_banking_indicator)** | Voice-of-Customer analytics on 59,795 Bolivian bank-app reviews: PySpark/Delta lakehouse, NPS by bank, churn logit (ROC-AUC 0.79), Power BI star schema |
 | **[AI-assisted BI with an LLM Wiki](https://github.com/dq-datasci/ProyectoWiki-Influencers)** | Ran an AI agent (Claude Code) to plan a BI project, then independently verified every figure it reported and compared it against Codex: how to use AI agents without trusting them blindly |
+| **[Bottling-plant simulation](https://github.com/dq-datasci/simulacion-planta-embotelladora)** · [3D demo](https://dq-datasci.github.io/simulacion-planta-embotelladora/) | Discrete-event simulation as an interactive 3D browser model plus a Python twin: replications, confidence intervals and costed scenarios |
+| **[Manaco business case](https://github.com/dq-datasci/manaco-inteligencia-comercial)** · [deck](https://dq-datasci.github.io/manaco-inteligencia-comercial/) | Data-competition case: audited, reproducible cleaning with every total reconciled, presented as an interactive web deck |
 | **[Decision-theory simulator](https://github.com/dq-datasci/U3-T1)** | Python simulation engine + Quarto/R executive reports for an inventory-liquidation decision under risk (EMV, Maximax, Maximin, Laplace, Savage) |
+| **[Sales & expenses BI in R](https://github.com/dq-datasci/BI_Project1)** · [live app](https://dqdatasci.shinyapps.io/BI_Project1_Dashboard/) | Data unification, R Markdown report and a Shiny dashboard deployed on shinyapps.io |
 | **[German Credit Scoring](https://github.com/dq-datasci/econometria-german-credit)** | Econometric credit scoring: Linear Probability vs Logit vs Probit in R |
 
 ### Toolbox
